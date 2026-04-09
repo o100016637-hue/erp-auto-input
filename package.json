@@ -1,0 +1,26 @@
+{
+  "name": "erp-invoice-recognition",
+  "version": "1.0.0",
+  "description": "鴻允營造帳單自動辨識系統 — 獨立版",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "review": "node start_review.js",
+    "check": "node --check *.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.85.0",
+    "axios": "^1.14.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "form-data": "^4.0.5",
+    "node-cron": "^4.2.1",
+    "openai": "^4.78.0",
+    "pdf-poppler": "^0.2.3",
+    "sharp": "^0.33.0"
+  }
+}

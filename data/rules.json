@@ -1,0 +1,1233 @@
+{
+  "vendor_rules": {
+    "示範": {
+      "project_rules": {
+        "水泥": {
+          "project": "牧林",
+          "confidence": 0.3,
+          "count": 3,
+          "learnedFrom": "correction"
+        }
+      },
+      "last_updated": "2026-04-03T10:11:32.207Z"
+    },
+    "王記": {
+      "project_rules": {
+        "鋼筋": {
+          "project": "春宜",
+          "confidence": 0.3,
+          "count": 3,
+          "learnedFrom": "correction"
+        }
+      },
+      "last_updated": "2026-04-03T10:11:40.172Z"
+    },
+    "測試": {
+      "project_rules": {
+        "鋼筋": {
+          "project": "春宜",
+          "confidence": 0.3,
+          "count": 3,
+          "learnedFrom": "correction"
+        }
+      },
+      "last_updated": "2026-04-03T10:13:31.695Z"
+    },
+    "三元電動貨車有限公司": {
+      "project_rules": {
+        "東元變頻冷氣": {
+          "project": "115費用",
+          "confidence": 0.3,
+          "count": 3,
+          "learnedFrom": "correction"
+        }
+      },
+      "last_updated": "2026-04-05T04:08:01.287Z"
+    },
+    "上鋒建材有限公司": {
+      "project_rules": {
+        "台泥": {
+          "project": "LTS-奕隆(大安段)-11311",
+          "confidence": 0.3,
+          "count": 3,
+          "learnedFrom": "correction"
+        }
+      },
+      "last_updated": "2026-04-05T12:16:04.213Z"
+    },
+    "埔塩預拌混凝土股份有限公司": {
+      "project_rules": {
+        "混凝土 3000 psi": {
+          "project": "秀水南營建 0911-",
+          "confidence": 0.3,
+          "count": 3,
+          "learnedFrom": "correction"
+        },
+        "運費": {
+          "project": "侑廷(和美)",
+          "confidence": 0.3,
+          "count": 3,
+          "learnedFrom": "correction"
+        }
+      },
+      "last_updated": "2026-04-08T07:50:58.875Z"
+    }
+  },
+  "global_project_list": [
+    "114年氣體焊材",
+    "114費用",
+    "115年氣體焊材",
+    "115費用",
+    "一福堂(繼光段)",
+    "三元興-埔鹽國中",
+    "大甲區(順帆段)",
+    "心悅-上賀(橋頭)",
+    "心悅-張蓮豐五金",
+    "心悅-鹿港(郭厝)",
+    "巨將(東石)",
+    "正成-田中高鐵展覽館(高鐵)",
+    "禾沐-里山東社區",
+    "劦實鑫(南白沙坑段)",
+    "宇正(下頭寮)",
+    "宇城-南投(新車埕段)",
+    "西湖公廟",
+    "我妹的家",
+    "李建賢修繕(龍富段)",
+    "侑廷(和美)",
+    "味源(夏田東)",
+    "林永縉住宅",
+    "花壇(春宜)",
+    "金昌(田尾)",
+    "金勝發廠房",
+    "奕隆(大安段)",
+    "紅樓",
+    "員林店鋪新建(益民段)",
+    "敏燁倉庫",
+    "笙曜興業",
+    "莊漢文-陳英姿店鋪(銀聯段)",
+    "麥寮-牧林",
+    "喜業-松強國小",
+    "喜業-樂活運動館",
+    "舜煜車庫",
+    "隆昌總部整修",
+    "隆金(山腳)",
+    "黃文欽-辰崧",
+    "煜成工業",
+    "瑞億企業社",
+    "碑頭二廠",
+    "達記(二重段)",
+    "鉅盛住宅(新水)",
+    "慈恩(中東)",
+    "銘宣出租廠房"
+  ],
+  "last_updated": "2026-04-08T07:50:58.875Z",
+  "project_mapping": [
+    {
+      "name": "114年氣體焊材",
+      "jdyTitle": "114年氣體焊材",
+      "jdyId": "6926a915e6f6bdc57f411f99",
+      "jdyCode": "GC251126010"
+    },
+    {
+      "name": "114費用",
+      "jdyTitle": "114費用  / Fei Yong",
+      "jdyId": "68b93c6382dffc03eab58f26",
+      "jdyCode": "GC250904020"
+    },
+    {
+      "name": "115年氣體焊材",
+      "jdyTitle": "115年氣體焊材",
+      "jdyId": "6989a23e67ff8fa2194968a4",
+      "jdyCode": "GC260209002"
+    },
+    {
+      "name": "115費用",
+      "jdyTitle": "115費用  / Fei Yong",
+      "jdyId": "695f0eb75d3068f50bed4814",
+      "jdyCode": "GC260108001"
+    },
+    {
+      "name": "一福堂(繼光段)",
+      "jdyTitle": "LTS-一福堂(繼光段)-11407 / Yi Fu Tang",
+      "jdyId": "68b79d79eada58cbe514d3f6",
+      "jdyCode": "GC250903004"
+    },
+    {
+      "name": "三元興-埔鹽國中",
+      "jdyTitle": "LSS-三元興-埔鹽國中-11502",
+      "jdyId": "6978851bfc6a576327435cec",
+      "jdyCode": "GC260127004"
+    },
+    {
+      "name": "大甲區(順帆段)",
+      "jdyTitle": "LTS-大甲區(順帆段)-11308 / Da Jia",
+      "jdyId": "68b7a6573c0345805f5c0351",
+      "jdyCode": "GC250903010"
+    },
+    {
+      "name": "心悅-上賀(橋頭)",
+      "jdyTitle": "LSS-心悅-上賀(橋頭)-11304",
+      "jdyId": "6926de205003be6adab396d1",
+      "jdyCode": "GC251126011"
+    },
+    {
+      "name": "心悅-張蓮豐五金",
+      "jdyTitle": "LSS-心悅-張蓮豐五金-1150304",
+      "jdyId": "69a8c8c197bc6e8b76480e84",
+      "jdyCode": "GC260305004"
+    },
+    {
+      "name": "心悅-鹿港(郭厝)",
+      "jdyTitle": "LSS-心悅-鹿港(郭厝)-11401 /  Guo Cuo",
+      "jdyId": "68b79a6438b24b5a113df70c",
+      "jdyCode": "GC250903001"
+    },
+    {
+      "name": "巨將(東石)",
+      "jdyTitle": "LTS-巨將(東石)-11308 / Jyu Jiang",
+      "jdyId": "68f03c9b57a746281181a170",
+      "jdyCode": "GC251016005"
+    },
+    {
+      "name": "正成-田中高鐵展覽館(高鐵)",
+      "jdyTitle": "LSS-正成-田中高鐵展覽館(高鐵)-11312 / Tian Jhong Gao Tie",
+      "jdyId": "68c92ecde1cc949e14f5a108",
+      "jdyCode": "GC250916031"
+    },
+    {
+      "name": "禾沐-里山東社區",
+      "jdyTitle": "LSS-禾沐-里山東社區-11406",
+      "jdyId": "69451c7d5088e67d0e841aca",
+      "jdyCode": "GC251219008"
+    },
+    {
+      "name": "劦實鑫(南白沙坑段)",
+      "jdyTitle": "LSC-劦實鑫(南白沙坑段)-11410",
+      "jdyId": "68f189879009b09064ed54b7",
+      "jdyCode": "GC251017007"
+    },
+    {
+      "name": "宇正(下頭寮)",
+      "jdyTitle": "LTS-宇正(下頭寮)-11106 / Yu Jheng",
+      "jdyId": "68ccaa5584bbc3a1291d702c",
+      "jdyCode": "GC250919035"
+    },
+    {
+      "name": "宇城-南投(新車埕段)",
+      "jdyTitle": "LSS-宇城-南投(新車埕段)-1130802  / Che Cheng",
+      "jdyId": "68ba8816ed6899453b01997f",
+      "jdyCode": "GC250905023"
+    },
+    {
+      "name": "西湖公廟",
+      "jdyTitle": "NRSS-西湖公廟-11503",
+      "jdyId": "69a94bd5d6ace1e189ee9f1c",
+      "jdyCode": "GC260305006"
+    },
+    {
+      "name": "我妹的家",
+      "jdyTitle": "O-我妹的家-11402",
+      "jdyId": "68f82105c39aa55c94695cd2",
+      "jdyCode": "GC251022009"
+    },
+    {
+      "name": "李建賢修繕(龍富段)",
+      "jdyTitle": "S-李建賢修繕(龍富段)-11503",
+      "jdyId": "69a8c99b887d7fcd6ac8e632",
+      "jdyCode": "GC260305005"
+    },
+    {
+      "name": "侑廷(和美)",
+      "jdyTitle": "NRTS-侑廷(和美)-11501",
+      "jdyId": "69787f90ad3056e5d6bf2c2a",
+      "jdyCode": "GC260127003"
+    },
+    {
+      "name": "味源(夏田東)",
+      "jdyTitle": "LTC-味源(夏田東)-11005 / Wei Yuan",
+      "jdyId": "68c3c772bfbbd2053b6a799a",
+      "jdyCode": "GC250912026"
+    },
+    {
+      "name": "林永縉住宅",
+      "jdyTitle": "LTC-林永縉住宅-11310 / Lin Yong Jin",
+      "jdyId": "68b7a620305978281dc12e31",
+      "jdyCode": "GC250903008"
+    },
+    {
+      "name": "花壇(春宜)",
+      "jdyTitle": "LSS-花壇(春宜)-11208 / Chun Yi",
+      "jdyId": "68b7a5ec76751226c4bb8358",
+      "jdyCode": "GC250903007"
+    },
+    {
+      "name": "金昌(田尾)",
+      "jdyTitle": "NRTC-金昌(田尾)-11208  / Jin Chang",
+      "jdyId": "68b7a76b710b4507bc042314",
+      "jdyCode": "GC250903014"
+    },
+    {
+      "name": "金勝發廠房",
+      "jdyTitle": "LTS-金勝發廠房-11503",
+      "jdyId": "69c32638ea3aa860a851562d",
+      "jdyCode": "GC260325011"
+    },
+    {
+      "name": "奕隆(大安段)",
+      "jdyTitle": "LTS-奕隆(大安段)-11311 / Yi Long",
+      "jdyId": "68b7a67e0e34baa3f139221d",
+      "jdyCode": "GC250903011"
+    },
+    {
+      "name": "紅樓",
+      "jdyTitle": "NRSS-紅樓-11501",
+      "jdyId": "698320d6a48d18961ccfcfd9",
+      "jdyCode": "GC260204001"
+    },
+    {
+      "name": "員林店鋪新建(益民段)",
+      "jdyTitle": "LTS-員林店鋪新建(益民段)-11412",
+      "jdyId": "6930d0b4564be3c6ad6a117e",
+      "jdyCode": "GC251204002"
+    },
+    {
+      "name": "敏燁倉庫",
+      "jdyTitle": "NRSS-敏燁倉庫-11401",
+      "jdyId": "69a4d6fb9dee6b390e5864fa",
+      "jdyCode": "GC260302002"
+    },
+    {
+      "name": "笙曜興業",
+      "jdyTitle": "LTS-笙曜興業-11412",
+      "jdyId": "693b623b714b0e4b7c5a0795",
+      "jdyCode": "GC251212005"
+    },
+    {
+      "name": "莊漢文-陳英姿店鋪(銀聯段)",
+      "jdyTitle": "LSS-莊漢文-陳英姿店鋪(銀聯段)-11503",
+      "jdyId": "69b277c8873531e5c6a185df",
+      "jdyCode": "GC260312008"
+    },
+    {
+      "name": "麥寮-牧林",
+      "jdyTitle": "LSS-麥寮-牧林-11406 / Mu Lin",
+      "jdyId": "68b79c7d0356beaa68732adc",
+      "jdyCode": "GC250903002"
+    },
+    {
+      "name": "喜業-松強國小",
+      "jdyTitle": "LSS-喜業-松強國小-11407 /  Song Ciang Guo Siao",
+      "jdyId": "68b79dd8e4eda064767129ca",
+      "jdyCode": "GC250903005"
+    },
+    {
+      "name": "喜業-樂活運動館",
+      "jdyTitle": "LSS-喜業-樂活運動館-11503",
+      "jdyId": "69c5cb0c2bb12dfebd1bbcea",
+      "jdyCode": "GC260327012"
+    },
+    {
+      "name": "舜煜車庫",
+      "jdyTitle": "NRTS-舜煜車庫-11412",
+      "jdyId": "6953b3910afff4fe1bfee7db",
+      "jdyCode": "GC251230012"
+    },
+    {
+      "name": "隆昌總部整修",
+      "jdyTitle": "O-隆昌總部整修-11308 / Long Chang Zong Du",
+      "jdyId": "68c3e7446229d6ccc0bab2ee",
+      "jdyCode": "GC250912029"
+    },
+    {
+      "name": "隆金(山腳)",
+      "jdyTitle": "LTS-隆金(山腳)-11112  /  Long Jin",
+      "jdyId": "68b7a6a5b1bbfe73351b65d6",
+      "jdyCode": "GC250903012"
+    },
+    {
+      "name": "黃文欽-辰崧",
+      "jdyTitle": "LTS-黃文欽-辰崧-11503",
+      "jdyId": "69c084a22796f140c52746ba",
+      "jdyCode": "GC260323010"
+    },
+    {
+      "name": "煜成工業",
+      "jdyTitle": "LTS-煜成工業-11503",
+      "jdyId": "69a7f1358a3c13a29175aab0",
+      "jdyCode": "GC260304003"
+    },
+    {
+      "name": "瑞億企業社",
+      "jdyTitle": "瑞億企業社",
+      "jdyId": "69b2872299f676df254c87a8",
+      "jdyCode": "GC260312009"
+    },
+    {
+      "name": "碑頭二廠",
+      "jdyTitle": "碑頭二廠",
+      "jdyId": "6940c0d627c5783f0ec42345",
+      "jdyCode": "GC251216007"
+    },
+    {
+      "name": "達記(二重段)",
+      "jdyTitle": "LTS-達記（二重段）11410",
+      "jdyId": "6969d3b965208b4094a4f07e",
+      "jdyCode": "GC260116002"
+    },
+    {
+      "name": "鉅盛住宅(新水)",
+      "jdyTitle": "LTC-鉅盛住宅(新水)-10807 / Jyu Cheng",
+      "jdyId": "68b7a644e178d30542893170",
+      "jdyCode": "GC250903009"
+    },
+    {
+      "name": "慈恩(中東)",
+      "jdyTitle": "LTS-慈恩(中東)-11304  / Jhong Dong",
+      "jdyId": "68b7a6c5e2bf77a417edc6a1",
+      "jdyCode": "GC250903013"
+    },
+    {
+      "name": "銘宣出租廠房",
+      "jdyTitle": "LTS-銘宣出租廠房-11306",
+      "jdyId": "690a9366fd0c78a066e323f9",
+      "jdyCode": "GC251105001"
+    }
+  ],
+  "vendor_mapping": [
+    {
+      "name": "104資訊科技股份有限公司",
+      "code": "GYS26033100172",
+      "jdyId": "69cb93cef22f0e1552d4fe54"
+    },
+    {
+      "name": "九喬開發顧問有限公司",
+      "code": "GYS26040200174",
+      "jdyId": "69cdfe37c57d9a48c9277380"
+    },
+    {
+      "name": "三元電動捲門馬達有限公司(東元齒輪)",
+      "code": "GYS26022300148",
+      "jdyId": "699bcbfa8ff4761f39a281f6"
+    },
+    {
+      "name": "三立化學股份有限公司",
+      "code": "GYS26031600162",
+      "jdyId": "69b7912da0258d4e72fba58c"
+    },
+    {
+      "name": "三佰大工程行(板模宏)",
+      "code": "GYS25092200020",
+      "jdyId": "68d0c925eeebba5b04c03fe8"
+    },
+    {
+      "name": "三溢氣体有限公司",
+      "code": "GYS25112600073",
+      "jdyId": "692664a542a0144fcc51c6cb"
+    },
+    {
+      "name": "上鋒建材有限公司",
+      "code": "GYS25092400030",
+      "jdyId": "68d35e7c1f3aa480953fcdb5"
+    },
+    {
+      "name": "土尾陳庭堃",
+      "code": "GYS25092500046",
+      "jdyId": "68d4e97236b70db78df1afa1"
+    },
+    {
+      "name": "大展建材有限公司(韋力)",
+      "code": "GYS26010700124",
+      "jdyId": "695dbcfa2b947b4e9bdaeb53"
+    },
+    {
+      "name": "大彰化衛生企業行",
+      "code": "GYS25103000065",
+      "jdyId": "690301a995cb482b1505b101"
+    },
+    {
+      "name": "大榮貨運",
+      "code": "GYS25103000062",
+      "jdyId": "6902fa46990801271a2e824e"
+    },
+    {
+      "name": "大銘工程行",
+      "code": "GYS26020400142",
+      "jdyId": "69830b6728cf92debabf6261"
+    },
+    {
+      "name": "不知名五金行、網路商店",
+      "code": "GYS25102700058",
+      "jdyId": "68ff207bb4aec5f70fa2fbb0"
+    },
+    {
+      "name": "支援工資",
+      "code": "GYS26020900144",
+      "jdyId": "69895bedf498a1d85269d966"
+    },
+    {
+      "name": "日立廣告招牌",
+      "code": "GYS25102200056",
+      "jdyId": "68f84629b38f5d74f3b433ed"
+    },
+    {
+      "name": "木材行",
+      "code": "GYS26032400170",
+      "jdyId": "69c209066bd67fdb08aa3b10"
+    },
+    {
+      "name": "以勒電腦科技有限公司",
+      "code": "GYS26033100171",
+      "jdyId": "69cb89ed7de0fb814ebfa545"
+    },
+    {
+      "name": "弗師特企業有限公司",
+      "code": "GYS25120200094",
+      "jdyId": "692eb233e33c3e7d5a4a9759"
+    },
+    {
+      "name": "正暉企業社(慶煌)",
+      "code": "GYS25091100015",
+      "jdyId": "68c274b8e5c2b3960e862f55"
+    },
+    {
+      "name": "民峰實業股份有限公司",
+      "code": "GYS25092400032",
+      "jdyId": "68d35ffaf720c87501dea4d2"
+    },
+    {
+      "name": "永安五金行",
+      "code": "GYS25102100055",
+      "jdyId": "68f7362584fa0f14773d5b6c"
+    },
+    {
+      "name": "永佳塗裝有限公司",
+      "code": "GYS26031800164",
+      "jdyId": "69ba337663d3b5dfa044f5c1"
+    },
+    {
+      "name": "永和工業社(吳林金聰)",
+      "code": "GYS25121200107",
+      "jdyId": "693bcf2fab5571547ce2fcfb"
+    },
+    {
+      "name": "由仁工業股份有限公司",
+      "code": "GYS25100100052",
+      "jdyId": "68dcc66a8fac81300169ddff"
+    },
+    {
+      "name": "申宏企業社(香腸)",
+      "code": "GYS25092500045",
+      "jdyId": "68d4e73220a1c467e2fc14c1"
+    },
+    {
+      "name": "立揚",
+      "code": "GYS25112400071",
+      "jdyId": "6923fdf063a350179eb99a1b"
+    },
+    {
+      "name": "立登機電顧問有限公司",
+      "code": "GYS26020500143",
+      "jdyId": "69844a54187024d82eb235aa"
+    },
+    {
+      "name": "立嵊股份有限公司 (立鎌)",
+      "code": "GYS25091100012",
+      "jdyId": "68c26763f8c7c8528ac84c33"
+    },
+    {
+      "name": "光影廣告",
+      "code": "GYS25102700057",
+      "jdyId": "68ff2014803fd128772a792f"
+    },
+    {
+      "name": "全方位五金行",
+      "code": "GYS25103000063",
+      "jdyId": "6902fa7946d249c820ed572d"
+    },
+    {
+      "name": "全德行",
+      "code": "GYS25112600072",
+      "jdyId": "692664429dbc864e880de45d"
+    },
+    {
+      "name": "名將工程有限公司",
+      "code": "GYS25112600086",
+      "jdyId": "6926bdc5f7cdcddb75b1ffa6"
+    },
+    {
+      "name": "宇昶汽車修配廠(安順汽車)",
+      "code": "GYS25121000104",
+      "jdyId": "6938dfcdc3f898ec3b6f8002"
+    },
+    {
+      "name": "安亞汽車股份有限公司",
+      "code": "GYS25120300095",
+      "jdyId": "692f8bbb61cbcc58bf0e8e5c"
+    },
+    {
+      "name": "旭晟工業社",
+      "code": "GYS26040200175",
+      "jdyId": "69ce25ade4fd8b90d6e37060"
+    },
+    {
+      "name": "有駿預拌混凝土股份有限公司(建彰)",
+      "code": "GYS25091000006",
+      "jdyId": "68c111ee26e004aceae3d6ba"
+    },
+    {
+      "name": "朱福生技師",
+      "code": "GYS26011500132",
+      "jdyId": "6968a35baa2bb588b7d6a193"
+    },
+    {
+      "name": "百連汽車實業有限公司",
+      "code": "GYS26010600122",
+      "jdyId": "695cbff3c01ee7f4654dc9f4"
+    },
+    {
+      "name": "百鈜企業有限公司",
+      "code": "GYS25121200106",
+      "jdyId": "693bc5e979af2478236cbf6f"
+    },
+    {
+      "name": "佛山市腾郡装饰材料有限公司(中國廠商)",
+      "code": "GYS26032300168",
+      "jdyId": "69c0d5e80501b1de6b70b151"
+    },
+    {
+      "name": "佛山市臻阑金属制品有限公司(中國廠商)",
+      "code": "GYS26032000167",
+      "jdyId": "69bd0b3cebdcc42297f8f03a"
+    },
+    {
+      "name": "吳余惠美(一福堂鄰地)",
+      "code": "GYS25112800093",
+      "jdyId": "69295d3871c9544c124656e7"
+    },
+    {
+      "name": "呈榮科技有限公司",
+      "code": "GYS26012900136",
+      "jdyId": "697b21324f40da2f54e0a404"
+    },
+    {
+      "name": "宏戶工程行",
+      "code": "GYS25092400036",
+      "jdyId": "68d3851870215f04968580ca"
+    },
+    {
+      "name": "沛承工具機械行",
+      "code": "GYS26010900128",
+      "jdyId": "69609e15b1afb27eb1e953e4"
+    },
+    {
+      "name": "良錕有限公司",
+      "code": "GYS25091100013",
+      "jdyId": "68c267a1b17d25bf54ea47f1"
+    },
+    {
+      "name": "佳固顧問行",
+      "code": "GYS26031000154",
+      "jdyId": "69afd0ed3807408a118267b1"
+    },
+    {
+      "name": "和發工程行",
+      "code": "GYS25092200022",
+      "jdyId": "68d0de2a98b638a88767fc0c"
+    },
+    {
+      "name": "和興工程行",
+      "code": "GYS25112600085",
+      "jdyId": "6926bd12c2013156bfaf8940"
+    },
+    {
+      "name": "奇品洗車場",
+      "code": "GYS26031200158",
+      "jdyId": "69b263fa091e4c095a503c67"
+    },
+    {
+      "name": "尚穎工程有限公司(金峰)",
+      "code": "GYS25112600090",
+      "jdyId": "6926c040f8af1b399d0d5abf"
+    },
+    {
+      "name": "明創應用科技有限公司",
+      "code": "GYS25121500111",
+      "jdyId": "693f744b3cd0d8ad07d45f2d"
+    },
+    {
+      "name": "東正環保有限公司",
+      "code": "GYS26011600134",
+      "jdyId": "6969aa4300462410eba03561"
+    },
+    {
+      "name": "東林起重有限公司(騰馳)",
+      "code": "GYS25092500049",
+      "jdyId": "68d5026f30b4c02cc1803772"
+    },
+    {
+      "name": "河南長帆鋁業有限公司(中國廠商)",
+      "code": "GYS26020900146",
+      "jdyId": "69899d944eed1629bfb967ed"
+    },
+    {
+      "name": "泓垣霖科技有限公司",
+      "code": "GYS26020900145",
+      "jdyId": "69898dbbb6ef33701b4356de"
+    },
+    {
+      "name": "泳豪輕鋼架工程行(輕隔間強)",
+      "code": "GYS25102800060",
+      "jdyId": "69002168cf282b8329fe4c09"
+    },
+    {
+      "name": "矽利康柯",
+      "code": "GYS25121800115",
+      "jdyId": "69434f2a28e4499037bacf4b"
+    },
+    {
+      "name": "迎豊工程行",
+      "code": "GYS26010600120",
+      "jdyId": "695cb73bcba44b0ac8e7dd06"
+    },
+    {
+      "name": "金永昌鋼鐵有限公司",
+      "code": "GYS26010200119",
+      "jdyId": "6957268caeaac92fc6fabcf0"
+    },
+    {
+      "name": "金城車業有限公司",
+      "code": "GYS25112600081",
+      "jdyId": "6926ba928a6350a1caef68ff"
+    },
+    {
+      "name": "金圓鑫實業股份有限公司",
+      "code": "GYS25092400039",
+      "jdyId": "68d38fbf42f92a0c48bbc90e"
+    },
+    {
+      "name": "信昇整體粉光工程行",
+      "code": "GYS25092500047",
+      "jdyId": "68d4ea2d8b30a0b635e9d08c"
+    },
+    {
+      "name": "冠宇鷹架工程(鴻宇)",
+      "code": "GYS25092400038",
+      "jdyId": "68d38be8dd277313c29ad385"
+    },
+    {
+      "name": "厚康建材有限公司(大貿)",
+      "code": "GYS25092300026",
+      "jdyId": "68d256bc3681868037ada9de"
+    },
+    {
+      "name": "城悅開發顧問有限公司",
+      "code": "GYS26020200137",
+      "jdyId": "69806fa8c8000f241a60e2f7"
+    },
+    {
+      "name": "威昇企業有限公司",
+      "code": "GYS26031200157",
+      "jdyId": "69b22c6e142ceedc2a130a7c"
+    },
+    {
+      "name": "帝君工程行",
+      "code": "GYS26020300140",
+      "jdyId": "69818524a95f01b213144ca0"
+    },
+    {
+      "name": "政府公家機關(收據、繳費)",
+      "code": "GYS25102800061",
+      "jdyId": "69002dcb87d873083d6e8cbf"
+    },
+    {
+      "name": "星程工程行(顧豪傑 = 磁磚吉)",
+      "code": "GYS25092500041",
+      "jdyId": "68d4e5ba53deed31f12f6eeb"
+    },
+    {
+      "name": "砌磚莊",
+      "code": "GYS25121500110",
+      "jdyId": "693f73bc4e92b52605e51da5"
+    },
+    {
+      "name": "美奇企業社",
+      "code": "GYS25092400040",
+      "jdyId": "68d39052943e1a201d5effe3"
+    },
+    {
+      "name": "倉利工程行",
+      "code": "GYS26011300130",
+      "jdyId": "6965d508038c9212a49ec5ee"
+    },
+    {
+      "name": "員林建發行",
+      "code": "GYS25102800059",
+      "jdyId": "6900212107518fb8f721ecc2"
+    },
+    {
+      "name": "埔塩預拌混凝土股份有限公司(久連)",
+      "code": "GYS25112600084",
+      "jdyId": "6926bc758032492ce2ffe0ad"
+    },
+    {
+      "name": "埔鹽農會",
+      "code": "GYS26032400169",
+      "jdyId": "69c208eeabdb5cf167ce0cff"
+    },
+    {
+      "name": "家承工程行(綁鐵得)",
+      "code": "GYS25092200025",
+      "jdyId": "68d0dfd0f05f219e45b72155"
+    },
+    {
+      "name": "展鑫電腦有限公司",
+      "code": "GYS25092600050",
+      "jdyId": "68d5ea56923de3626f6778b1"
+    },
+    {
+      "name": "峻興電機工程有限公司",
+      "code": "GYS26011600133",
+      "jdyId": "6969a5360f42840f798f00c5"
+    },
+    {
+      "name": "振群工程行",
+      "code": "GYS25112600091",
+      "jdyId": "6926c0ae7adbbfb577251913"
+    },
+    {
+      "name": "晉利鋼鐵股份有限公司",
+      "code": "GYS25091100017",
+      "jdyId": "68c277ada4a88fc51b348196"
+    },
+    {
+      "name": "晉利鋼鐵股份有限公司劦竣營業所--晉利(劦竣廠)",
+      "code": "GYS25123000117",
+      "jdyId": "6953785b42f18e9cd372b788"
+    },
+    {
+      "name": "晟達工業股份有限公司",
+      "code": "GYS25122300116",
+      "jdyId": "694a23ec26e9e33825920d6e"
+    },
+    {
+      "name": "泰興五金股份有限公司",
+      "code": "GYS25120900101",
+      "jdyId": "6937c02ff728fee148db5970"
+    },
+    {
+      "name": "益彰機械材料行",
+      "code": "GYS26031300159",
+      "jdyId": "69b3a813c130958044cbc4a6"
+    },
+    {
+      "name": "益興鐵材有限公司",
+      "code": "GYS25091000004",
+      "jdyId": "68c109fab75c03afd6e8c291"
+    },
+    {
+      "name": "祐鑫企業社(信堯)",
+      "code": "GYS25112600082",
+      "jdyId": "6926bb034db5f0770f62d692"
+    },
+    {
+      "name": "耕程科技有限公司",
+      "code": "GYS26010600121",
+      "jdyId": "695cbb1dc7f9307f04e1b7f7"
+    },
+    {
+      "name": "財源帆布行",
+      "code": "GYS25103100066",
+      "jdyId": "690454b6c1dd22c0c85fc958"
+    },
+    {
+      "name": "陞曜環保科技股份有限公司",
+      "code": "GYS26020300138",
+      "jdyId": "6981553c21f4b6ce1306ac26"
+    },
+    {
+      "name": "高昇土木包工業",
+      "code": "GYS25092400035",
+      "jdyId": "68d383c35911b3b2c8d81f74"
+    },
+    {
+      "name": "國泰工地保險--張家銘",
+      "code": "GYS25092400031",
+      "jdyId": "68d35fb1ce74e4a23d092257"
+    },
+    {
+      "name": "國隆螺絲股份有限公司(荃省工程)",
+      "code": "GYS25091100011",
+      "jdyId": "68c266b7cd2b3d3ac9efda2e"
+    },
+    {
+      "name": "將成電動工具行",
+      "code": "GYS26031300160",
+      "jdyId": "69b3ad7ae0676f5c4f4172d2"
+    },
+    {
+      "name": "常坤鋼鐵工程",
+      "code": "GYS26020300139",
+      "jdyId": "698160fea9362c601c2a9328"
+    },
+    {
+      "name": "得泰鋼鐵股份有限公司",
+      "code": "GYS25091100008",
+      "jdyId": "68c26424222f0d98b101838c"
+    },
+    {
+      "name": "得偉電動工具",
+      "code": "GYS26031800165",
+      "jdyId": "69ba3cf7d6903eefe3e02ba6"
+    },
+    {
+      "name": "啟台股份有限公司",
+      "code": "GYS26010700123",
+      "jdyId": "695db582afe3688ce8e79309"
+    },
+    {
+      "name": "啟陽五金行",
+      "code": "GYS25112600077",
+      "jdyId": "69266698b20ef95cb8f9ab9a"
+    },
+    {
+      "name": "梧凰焊材工業股份有限公司(焊鑫)",
+      "code": "GYS25112600074",
+      "jdyId": "6926653b1df92b0a7d0660f6"
+    },
+    {
+      "name": "添和工程行",
+      "code": "GYS25092400033",
+      "jdyId": "68d383019f4013a8c5d1b59d"
+    },
+    {
+      "name": "清樹企業有限公司(凱全)",
+      "code": "GYS25112600088",
+      "jdyId": "6926bec6e40987b58c9b540f"
+    },
+    {
+      "name": "焊接阿安",
+      "code": "GYS25103100067",
+      "jdyId": "69047130a342ad6e556eb62a"
+    },
+    {
+      "name": "焊鑫有限公司(梧凰)",
+      "code": "GYS26010700125",
+      "jdyId": "695df307b57b4ec413815327"
+    },
+    {
+      "name": "盛倫水電工程行",
+      "code": "GYS25120900103",
+      "jdyId": "6937e987c5305b6d38424d8f"
+    },
+    {
+      "name": "翊誠起重工程行",
+      "code": "GYS26031000152",
+      "jdyId": "69af826556682c4a414a19d2"
+    },
+    {
+      "name": "陳侃利",
+      "code": "GYS26020300141",
+      "jdyId": "6981bae83a8c239625c70146"
+    },
+    {
+      "name": "傑裕工程行(林益欽)",
+      "code": "GYS25092200021",
+      "jdyId": "68d0ddaeb3b3bce69daa192e"
+    },
+    {
+      "name": "凱全金屬工程有限公司(清樹)",
+      "code": "GYS25112600087",
+      "jdyId": "6926be7f3a5dcfff25a0c23c"
+    },
+    {
+      "name": "勝輝鋼鐵工業股份有限公司",
+      "code": "GYS26031700163",
+      "jdyId": "69b8b0c8ca1308c41dd1b4c7"
+    },
+    {
+      "name": "喬雅清潔社",
+      "code": "GYS25120900102",
+      "jdyId": "6937c2cc6c9ffbba4bb580f0"
+    },
+    {
+      "name": "堯順企業社",
+      "code": "GYS25092300027",
+      "jdyId": "68d257da118114ba90fdd68a"
+    },
+    {
+      "name": "富邦產險(車子)",
+      "code": "GYS26031000150",
+      "jdyId": "69af7b562db54a5de4e63ee5"
+    },
+    {
+      "name": "富霖興業有限公司",
+      "code": "GYS25121500112",
+      "jdyId": "693f995b805ed2a28fd1fcbf"
+    },
+    {
+      "name": "朝和鋼鐵有限公司",
+      "code": "GYS25091000005",
+      "jdyId": "68c10b909b423534d74aad2c"
+    },
+    {
+      "name": "朝盛企業社(尚輪)",
+      "code": "GYS25092500048",
+      "jdyId": "68d4ed7072c056fea7d9dd86"
+    },
+    {
+      "name": "無法判斷",
+      "code": "GYS26040200177",
+      "jdyId": "69ce4d1193370551efc6fcd8"
+    },
+    {
+      "name": "竣豐捲門企業社(小劉)",
+      "code": "GYS25091100009",
+      "jdyId": "68c265bf46ceb9d377a77887"
+    },
+    {
+      "name": "筑穩工程行",
+      "code": "GYS26010800127",
+      "jdyId": "695f693c9a0555baf1165008"
+    },
+    {
+      "name": "統沅科技有限公司 (漢特威)",
+      "code": "GYS26021000147",
+      "jdyId": "698a9e60643f9972c9a475b1"
+    },
+    {
+      "name": "詠順工程行",
+      "code": "GYS26011300129",
+      "jdyId": "6965c061fc7c23954f8c641e"
+    },
+    {
+      "name": "詠聖建材行",
+      "code": "GYS25092300028",
+      "jdyId": "68d25db74ca873156ac67515"
+    },
+    {
+      "name": "詠聖機械有限公司",
+      "code": "GYS25112600075",
+      "jdyId": "6926658ad9a6c1aacd3a0865"
+    },
+    {
+      "name": "賀臨企業股份有限公司(愛惠浦)",
+      "code": "GYS26011900135",
+      "jdyId": "696de7fad411d6ef73e24459"
+    },
+    {
+      "name": "進富工程行",
+      "code": "GYS25091100014",
+      "jdyId": "68c2681c5907d45535273dc4"
+    },
+    {
+      "name": "郵局",
+      "code": "GYS25100800054",
+      "jdyId": "68e61a6802a0b3a8ba4e3201"
+    },
+    {
+      "name": "開泰工業社",
+      "code": "GYS25112600079",
+      "jdyId": "6926b9ca9ef675d8e6121940"
+    },
+    {
+      "name": "順成吊車",
+      "code": "GYS25112600078",
+      "jdyId": "692669e529788846b4233fb4"
+    },
+    {
+      "name": "順通包通衛生工程行",
+      "code": "GYS25103000064",
+      "jdyId": "69030197812f8d22022c1718"
+    },
+    {
+      "name": "黃建成  (沒有發票)",
+      "code": "GYS25121200109",
+      "jdyId": "693bd22dd46199a2dc94daa7"
+    },
+    {
+      "name": "黃建成建築師事務所  (有開發票)",
+      "code": "GYS25121200108",
+      "jdyId": "693bd20d0bac8f62169b91e2"
+    },
+    {
+      "name": "塏勛工程行( 送車錦明)",
+      "code": "GYS25123000118",
+      "jdyId": "69537984b5fbc96c42726cbe"
+    },
+    {
+      "name": "廉風聯合會計師事務所",
+      "code": "GYS26031000155",
+      "jdyId": "69afdc265302bdc7b530a3fa"
+    },
+    {
+      "name": "敬茂通運行",
+      "code": "GYS25091100010",
+      "jdyId": "68c2662e52d0f8423da10017"
+    },
+    {
+      "name": "新湧元鐵材有限公司",
+      "code": "GYS25092200024",
+      "jdyId": "68d0df87f3728b4cd76dfc26"
+    },
+    {
+      "name": "新龍興輪胎行",
+      "code": "GYS25112600076",
+      "jdyId": "692665e7691a5f9c55ca88fc"
+    },
+    {
+      "name": "楊子育",
+      "code": "GYS26031000151",
+      "jdyId": "69af821759f11befe79823a6"
+    },
+    {
+      "name": "楊其煜(一福堂鄰地)",
+      "code": "GYS25120300096",
+      "jdyId": "692ffe756e4c2064b655eeea"
+    },
+    {
+      "name": "瑞億企業社",
+      "code": "GYS25091100018",
+      "jdyId": "68c277d2ce33dd21695bc65a"
+    },
+    {
+      "name": "萬桶洋行有限公司",
+      "code": "GYS25112600080",
+      "jdyId": "6926ba3f30763b9907bf5235"
+    },
+    {
+      "name": "群森工程行",
+      "code": "GYS26040200176",
+      "jdyId": "69ce2be3d9fce361b0c61e4f"
+    },
+    {
+      "name": "誠益石材有限公司",
+      "code": "GYS25112600092",
+      "jdyId": "6926c193457ea8a69e2ccf1b"
+    },
+    {
+      "name": "運進企業社(運祺吊車)",
+      "code": "GYS25120900097",
+      "jdyId": "69379374fbe31209158c2eef"
+    },
+    {
+      "name": "鈺豪有限公司",
+      "code": "GYS26040100173",
+      "jdyId": "69ccb5bc843a816930c4cd37"
+    },
+    {
+      "name": "鉅立工程行(懋霖)",
+      "code": "GYS25112600083",
+      "jdyId": "6926bb82103a5a321d07d164"
+    },
+    {
+      "name": "鉅盛鋼鋁有限公司",
+      "code": "GYS25112600089",
+      "jdyId": "6926bf42aef3b02d8bf1740b"
+    },
+    {
+      "name": "鉅赫工程有限公司(施子宏)",
+      "code": "GYS26031100156",
+      "jdyId": "69b0f80557090d85d04eda66"
+    },
+    {
+      "name": "彰化協進會",
+      "code": "GYS26031600161",
+      "jdyId": "69b75ca7c32ff2fec57c1be1"
+    },
+    {
+      "name": "彰鹿預拌混凝土股份有限公司",
+      "code": "GYS25120900098",
+      "jdyId": "6937b50ceca928f28c19736f"
+    },
+    {
+      "name": "漢特威有限公司",
+      "code": "GYS25121600113",
+      "jdyId": "6940bd7c9f929a5a7b68e818"
+    },
+    {
+      "name": "遠稻企業社",
+      "code": "GYS25092400029",
+      "jdyId": "68d35e25be088320f7733788"
+    },
+    {
+      "name": "銨贊企業有限公司",
+      "code": "GYS26010700126",
+      "jdyId": "695dfa5123d058411790d17d"
+    },
+    {
+      "name": "廣得成股份有限公司",
+      "code": "GYS25092500042",
+      "jdyId": "68d4e5f75b56d4294f66b93d"
+    },
+    {
+      "name": "慶煌五金行(正暉)",
+      "code": "GYS25091200019",
+      "jdyId": "68c3b466417997d8ef8a0a7f"
+    },
+    {
+      "name": "震昌混凝土股份有限公司",
+      "code": "GYS25100800053",
+      "jdyId": "68e5faa98224ca52f67eceff"
+    },
+    {
+      "name": "樺勝環保事業股份有限公司",
+      "code": "GYS26031000153",
+      "jdyId": "69afab259ea36693d3cfe637"
+    },
+    {
+      "name": "燁立工程有限公司(明燁)",
+      "code": "GYS25103100068",
+      "jdyId": "69047bbd6fea0ead46d69e2a"
+    },
+    {
+      "name": "興威股份有限公司",
+      "code": "GYS25092500043",
+      "jdyId": "68d4e6753c827e31780c569f"
+    },
+    {
+      "name": "聯享企業社",
+      "code": "GYS25091100016",
+      "jdyId": "68c27785b660ac5e2b8dfab9"
+    },
+    {
+      "name": "聯旺工程行",
+      "code": "GYS25120900100",
+      "jdyId": "6937b8c8db795ec23c42f686"
+    },
+    {
+      "name": "聯昇企業社",
+      "code": "GYS25121200105",
+      "jdyId": "693bc45eb34c5b86f4252cb0"
+    },
+    {
+      "name": "聯慶工程行",
+      "code": "GYS25120900099",
+      "jdyId": "6937b7fd50988e0b506732e4"
+    },
+    {
+      "name": "鴻宇工程行(冠宇)",
+      "code": "GYS25092400037",
+      "jdyId": "68d38b9cf99de53a11ccc7d2"
+    },
+    {
+      "name": "鴻葉貿易有限公司",
+      "code": "GYS26032000166",
+      "jdyId": "69bce2265143e88c26dc4ffa"
+    },
+    {
+      "name": "豐裕工程行",
+      "code": "GYS25121700114",
+      "jdyId": "6941faf2ae35fc9d03b9ce2f"
+    },
+    {
+      "name": "礦泉水",
+      "code": "GYS26030600149",
+      "jdyId": "69aa8d87d5560eeb71403c76"
+    },
+    {
+      "name": "騰馳起重工程行(東林)",
+      "code": "GYS25092500044",
+      "jdyId": "68d4e6dc8996dd11d068e2bd"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+﻿node_modules/
+.env
+data/images/
+data/pending/
+data/已處置/
+data/review_log.json
+廠商簽單/
+*.zip
